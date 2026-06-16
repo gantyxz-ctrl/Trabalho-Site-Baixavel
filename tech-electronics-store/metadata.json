@@ -1,0 +1,6 @@
+{
+  "name": "Tech Electronics Store",
+  "description": "Visual e-commerce platform and premium audio sales showcase featuring interactive custom headphones and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
